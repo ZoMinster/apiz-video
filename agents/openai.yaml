@@ -1,0 +1,4 @@
+interface:
+  display_name: "APIZ Video"
+  short_description: "仅用 APIZ CLI 完成视频策划、生成与质检"
+  default_prompt: "Use $apiz-video to turn my brief into a complete video workflow and generate it using only APIZ."
